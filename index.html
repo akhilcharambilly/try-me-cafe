@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRY ME Cafe | Back soon with delightful flavours</title>
+<meta name="description" content="We're cooking something for you. TRY ME Cafe, Kovai Pudur, will be back soon with delightful flavours.">
+<meta name="theme-color" content="#2c1205">
+<link rel="canonical" href="https://akhilcharambilly.github.io/try-me-cafe/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TRY ME Cafe">
+<meta property="og:description" content="We're cooking something for you. Back soon with delightful flavours.">
+<meta property="og:url" content="https://akhilcharambilly.github.io/try-me-cafe/">
+<meta property="og:image" content="https://akhilcharambilly.github.io/try-me-cafe/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Noto+Serif:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #2c1205;
+  --gold: #f3cf86;
+  --copper: #c98350;
+  --cream: #fbeed6;
+  --soft: #d9bd9c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--cream);
+  font: 400 1.0625rem/1.65 "Noto Serif", Georgia, serif;
+}
+a { color: inherit; text-underline-offset: .25em; text-decoration-color: var(--copper); }
+a:hover { color: var(--gold); text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: auto;
+  padding: 8px 24px 40px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+}
+
+/* The logo's own brown background fades into the page on all four sides */
+.logo { position: relative; width: min(100%, 430px); }
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 4%, #000 97.5%, transparent), linear-gradient(transparent, #000 8%, #000 88%, transparent), radial-gradient(circle farthest-corner, #000 69%, transparent 84%);
+  -webkit-mask-composite: source-in;
+  mask: linear-gradient(90deg, transparent, #000 4%, #000 97.5%, transparent), linear-gradient(transparent, #000 8%, #000 88%, transparent), radial-gradient(circle farthest-corner, #000 69%, transparent 84%);
+  mask-composite: intersect;
+}
+.steam {
+  position: absolute;
+  left: 50%;
+  top: 11%;
+  width: 4%;
+  height: 16%;
+  border-radius: 50%;
+  background: var(--cream);
+  filter: blur(9px);
+  opacity: 0;
+  animation: rise 5s ease-out infinite;
+}
+.steam + .steam { left: 46%; animation-delay: 2.5s; }
+@keyframes rise {
+  0% { opacity: 0; transform: translateY(45%) scaleX(.7); }
+  35% { opacity: .22; }
+  100% { opacity: 0; transform: translate(35%, -55%) scaleX(1.9); }
+}
+
+h1 {
+  margin: 8px 0 14px;
+  font: 400 clamp(2.5rem, 10.5vw, 4.4rem)/1.04 "DM Serif Display", Georgia, serif;
+  color: var(--gold);
+  text-wrap: balance;
+}
+.lead { margin: 0; font-size: 1.2rem; line-height: 1.55; text-wrap: balance; }
+
+.visit {
+  margin-top: 32px;
+  padding-top: 26px;
+  border-top: 1px solid #c9835066;
+  color: var(--soft);
+}
+.visit h2 { margin: 0 0 8px; font: italic 400 1.5rem/1.3 "DM Serif Display", Georgia, serif; color: var(--cream); }
+address { font-style: normal; text-wrap: balance; }
+.phones { margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; }
+.phones a { padding: 10px 0; color: var(--cream); font-weight: 600; white-space: nowrap; }
+.phones a:hover { color: var(--gold); }
+
+footer { padding: 20px 24px 26px; text-align: center; font-size: .875rem; color: var(--soft); }
+
+@media (min-width: 900px) {
+  main { grid-template-columns: 1.08fr 1fr; align-items: center; gap: 56px; padding: 24px 40px; text-align: left; }
+  .logo { width: min(100%, 78vh); }
+  h1 { margin-top: 0; font-size: clamp(3.4rem, 5.4vw, 4.6rem); }
+  .phones { justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .steam { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">
+    <picture>
+      <source srcset="assets/logo.webp" type="image/webp">
+      <img src="assets/logo.jpg" width="1000" height="1000" alt="TRY ME cafe logo: a steaming coffee cup in a gold ring, with the words Shakes &amp; Snacks" fetchpriority="high">
+    </picture>
+    <span class="steam" aria-hidden="true"></span><span class="steam" aria-hidden="true"></span>
+  </div>
+  <div>
+    <h1>We’re cooking something for you.</h1>
+    <p class="lead">We’ll be back soon with delightful flavours.</p>
+    <section class="visit" aria-labelledby="visit">
+      <h2 id="visit">Find TRY ME</h2>
+      <address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=M.S.%20Complex%2C%20Perur%20Main%20Road%2C%20Kulathupalayam%20Pirivu%2C%20Kovai%20Pudur%20641042%2C%20Tamil%20Nadu" target="_blank" rel="noopener">M.S. Complex, Perur Main Road, Kulathupalayam Pirivu, Kovai Pudur – 641042, Tamil Nadu</a>
+        <div class="phones">
+          <a href="tel:+918667368530">+91 86673 68530</a>
+          <a href="tel:+919384485661">+91 93844 85661</a>
+        </div>
+      </address>
+    </section>
+  </div>
+</main>
+<footer>TRY ME · Good Food. Good Mood. · ©&nbsp;<span id="year">2026</span></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
